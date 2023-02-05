@@ -2,6 +2,8 @@
 
 > Flask starter template for better structuring.
 
+# Get started
+
 ### What is Flask?
 Flask is a micro web framework written in Python. It is classified as a microframework because it does not require particular tools or libraries. It has no database abstraction layer, form validation, or any other components where pre-existing third-party libraries provide common functions.
 
@@ -19,3 +21,38 @@ It pushed me to make a flask starter pack to solve the problem. In usual manner 
 - *login or authentication* with ***flask-login***
 - *ORM features* with ***FLASK-SQLAlchemy***
 - *DB Migrations* with ***Flask-Migrate***
+
+## Run application for the first time.
+```
+python manage.py init
+python manage.py makemigrations
+python manage.py migrate
+python manage.py createsuperuser
+python manage.py runserver
+```
+
+## Run Application
+```
+python manage.py runserver
+```
+If everything go accordingly and does not throw error you are mostly done.
+
+Open Your web Browser and put ```http://127.0.0.1:5000``` and press enter you should show see a welcome screen.
+
+## Migrate database
+```
+python manage.py makemigrations
+python manage.py migrate
+```
+
+## Create a new Super User or admin
+```
+python manage.py createsuperuser
+```
+
+
+- ***To Know more run*** 
+```
+python manage.py --help
+```
+
