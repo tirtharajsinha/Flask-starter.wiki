@@ -2,12 +2,11 @@
 
 > Flask starter template for better structuring.
 
-# Get started
 
-### What is Flask?
+## What is Flask?
 Flask is a micro web framework written in Python. It is classified as a microframework because it does not require particular tools or libraries. It has no database abstraction layer, form validation, or any other components where pre-existing third-party libraries provide common functions.
 
-### Why flask-starter?
+## Why flask-starter?
 Unlike django this does not have starter pack and developers have to write each and everything to start with flask. This can get pretty much boring. Same for me.
 
 
@@ -21,6 +20,8 @@ It pushed me to make a flask starter pack to solve the problem. In usual manner 
 - *login or authentication* with ***flask-login***
 - *ORM features* with ***FLASK-SQLAlchemy***
 - *DB Migrations* with ***Flask-Migrate***
+
+# Get started
 
 ## Run application for the first time.
 ```
